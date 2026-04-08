@@ -1,0 +1,2 @@
+# thequerycorner.com
+thequerycorner.com
